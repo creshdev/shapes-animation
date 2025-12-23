@@ -1,0 +1,174 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.left-half {
+    flex: 1;
+    background-color: #f0f0f0;
+    position: relative;
+    overflow: hidden; /* to keep shapes inside */
+}
+
+.shape {
+    position: absolute;
+    transition: transform 0.3s ease;
+}
+
+.circle {
+    left: 100px;
+    top: 100px;
+    width: 150px;
+    height: 150px;
+    background-color: #4CAF50;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.square {
+    left: 300px;
+    top: 100px;
+    width: 150px;
+    height: 150px;
+    background-color: #2196F3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.eye {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    max-height: 30px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.5s ease;
+    overflow: hidden;
+}
+
+.circle .left-eye {
+    top: 40px;
+    left: 35px;
+}
+
+.circle .right-eye {
+    top: 40px;
+    right: 35px;
+}
+
+.square .left-eye {
+    top: 40px;
+    left: 35px;
+}
+
+.square .right-eye {
+    top: 40px;
+    right: 35px;
+}
+
+.pupil {
+    width: 15px;
+    height: 15px;
+    background-color: black;
+    border-radius: 50%;
+    transition: transform 0.1s ease;
+}
+
+.mouth {
+    position: absolute;
+    bottom: 40px;
+    width: 40px;
+    height: 20px;
+    border: 2px solid white;
+    border-top: none;
+    border-radius: 0 0 20px 20px;
+    transition: all 0.5s ease;
+}
+
+.sad .mouth {
+    border-radius: 20px 20px 0 0;
+    border-bottom: none;
+    border-top: 2px solid white;
+}
+
+.frightened .eye {
+    height: 35px;
+}
+
+.frightened .mouth {
+    width: 50px;
+    height: 25px;
+}
+
+.surprised .eye {
+    height: 40px;
+}
+
+.surprised .mouth {
+    height: 10px;
+    border-radius: 5px;
+}
+
+.eyes-closed .eye {
+    height: 0;
+}
+
+.right-half {
+    flex: 1;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-form {
+    width: 300px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="email"], input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
